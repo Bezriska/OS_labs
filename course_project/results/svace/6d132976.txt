@@ -1,0 +1,32 @@
+https://gitlab.mai.ru/svace_test/student-mvpanarin/-/jobs/151868
+
+svace-build.log
+[ 10%] Building C object CMakeFiles/allocator.dir/src/allocator.c.o
+[ 20%] Building C object CMakeFiles/allocator.dir/src/first_fit.c.o
+[ 30%] Building C object CMakeFiles/allocator.dir/src/buddy.c.o
+[ 50%] Building C object CMakeFiles/benchmark.dir/src/benchmark.c.o
+[ 60%] Building C object CMakeFiles/demo.dir/tests/demo.c.o
+[ 70%] Building C object CMakeFiles/test_allocator.dir/tests/test.c.o
+  6 C/C++ units are ready.
+
+svace-analyze.log
+├ (1/6) Analyzing compilation 'buddy.e0f815595cfe0015803432781e5253f8'.
+├ (2/6) Analyzing compilation 'allocator.69106f4c42d467b53ee535b8f78b6da8'.
+├ (3/6) Analyzing compilation 'first_fit.9c9ebd9192d2e6254a5066db1182c1a8'.
+├ (4/6) Analyzing compilation 'demo.1e2f1cf096f4f452d828eaf11f05ca68'.
+├ (5/6) Analyzing compilation 'test.ca43356d9cecf50aa486fd1c3693a988'.
+├ (6/6) Analyzing compilation 'benchmark.755bc693d4896effbfc43b9e96e6fd36'.
+Analysis results:
+INTEGER_OVERFLOW: 2
+LOCAL_VAR.HUGE: 1
+Total warnings: 3
+Number of analyzed source code lines: 12099
+Svace results ID (only svres): 59e629abfe259a6688b7c61351e0ef866fbdb8ab
+Total operating time:  24s
+
+svacer-upload.log
+2026-12-25T11:20:17.708Z	info	Svace  version: Svace version 6.0.260921 (git rev c1662414f11824dc78deec9a744b9db71f2f444e 2026-09-23 11:54:45 +0300)
+2026-12-25T11:20:19.912Z	info	Processed 3 warnings, 0 warnings had non-empty reviews
+2026-12-25T11:20:19.951Z	info	Snapshot  = 6d132976 project = svace-test-student-mvpanarin branch = main
+2026-12-25T11:20:19.991Z	info	Snapshot  = 6d132976 project = svace-test-student-mvpanarin branch = main
+2026-12-25T11:20:21.973Z	info	Upload SUCCESS

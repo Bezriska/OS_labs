@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="824" viewBox="0 0 1040 824">
+<rect width="100%" height="100%" fill="#f7f8fa"/>
+<g font-family="Arial, sans-serif" fill="#16293a">
+<text x="30" y="40" font-size="26" font-weight="700">First Fit и Buddy System</text>
+<text x="30" y="69" font-size="16" font-weight="400">Медианы 15 серий   /   Пул 1 МиБ   /   1 024 запроса в исходной серии</text>
+<rect x="777" y="29" width="14" height="14" fill="#116b80"/>
+<text x="798" y="42" font-size="16" font-weight="600">First Fit</text>
+<rect x="905" y="29" width="14" height="14" fill="#bc4c26"/>
+<text x="926" y="42" font-size="16" font-weight="600">Buddy</text>
+<rect x="20" y="93" width="490" height="324" rx="10" fill="white"/>
+<text x="35" y="123" font-size="18" font-weight="600">Выделение, нс на попытку</text>
+<text x="34" y="159" font-size="14" font-weight="400">Блоки по 128 Б</text>
+<rect x="226" y="141" width="48.70074458294989" height="11" fill="#116b80"/>
+<text x="280.7007445829499" y="151" font-size="13" font-weight="400">2.97</text>
+<rect x="226" y="157" width="196.0" height="11" fill="#bc4c26"/>
+<text x="428.0" y="167" font-size="13" font-weight="400">11.95</text>
+<text x="34" y="204" font-size="14" font-weight="400">Случайные размеры</text>
+<rect x="226" y="186" width="38.02776336274001" height="11" fill="#116b80"/>
+<text x="270.02776336274" y="196" font-size="13" font-weight="400">2.99</text>
+<rect x="226" y="202" width="196.0" height="11" fill="#bc4c26"/>
+<text x="428.0" y="212" font-size="13" font-weight="400">15.42</text>
+<text x="34" y="249" font-size="14" font-weight="400">Случайное освобождение</text>
+<rect x="226" y="231" width="38.43162449193654" height="11" fill="#116b80"/>
+<text x="270.43162449193653" y="241" font-size="13" font-weight="400">2.99</text>
+<rect x="226" y="247" width="196.0" height="11" fill="#bc4c26"/>
+<text x="428.0" y="257" font-size="13" font-weight="400">15.25</text>
+<text x="34" y="294" font-size="14" font-weight="400">Заполнение промежутков</text>
+<rect x="226" y="276" width="196.0" height="11" fill="#116b80"/>
+<text x="428.0" y="286" font-size="13" font-weight="400">43.54</text>
+<rect x="226" y="292" width="56.73956682514527" height="11" fill="#bc4c26"/>
+<text x="288.7395668251453" y="302" font-size="13" font-weight="400">12.60</text>
+<text x="34" y="339" font-size="14" font-weight="400">Переполнение</text>
+<rect x="226" y="321" width="35.77988272440235" height="11" fill="#116b80"/>
+<text x="267.77988272440234" y="331" font-size="13" font-weight="400">2.83</text>
+<rect x="226" y="337" width="196.0" height="11" fill="#bc4c26"/>
+<text x="428.0" y="347" font-size="13" font-weight="400">15.52</text>
+<text x="34" y="384" font-size="14" font-weight="400">Граница 256 Б</text>
+<rect x="226" y="366" width="47.080363607111266" height="11" fill="#116b80"/>
+<text x="279.0803636071113" y="376" font-size="13" font-weight="400">2.99</text>
+<rect x="226" y="382" width="195.99999999999997" height="11" fill="#bc4c26"/>
+<text x="428.0" y="392" font-size="13" font-weight="400">12.43</text>
+<rect x="530" y="93" width="490" height="324" rx="10" fill="white"/>
+<text x="545" y="123" font-size="18" font-weight="600">Освобождение, нс на блок</text>
+<text x="544" y="159" font-size="14" font-weight="400">Блоки по 128 Б</text>
+<rect x="736" y="141" width="44.52496714848883" height="11" fill="#116b80"/>
+<text x="786.5249671484888" y="151" font-size="13" font-weight="400">1.38</text>
+<rect x="736" y="157" width="196.0" height="11" fill="#bc4c26"/>
+<text x="938.0" y="167" font-size="13" font-weight="400">6.09</text>
+<text x="544" y="204" font-size="14" font-weight="400">Случайные размеры</text>
+<rect x="736" y="186" width="31.51587024764562" height="11" fill="#116b80"/>
+<text x="773.5158702476456" y="196" font-size="13" font-weight="400">1.38</text>
+<rect x="736" y="202" width="196.0" height="11" fill="#bc4c26"/>
+<text x="938.0" y="212" font-size="13" font-weight="400">8.60</text>
+<text x="544" y="249" font-size="14" font-weight="400">Случайное освобождение</text>
+<rect x="736" y="231" width="196.0" height="11" fill="#116b80"/>
+<text x="938.0" y="241" font-size="13" font-weight="400">67.93</text>
+<rect x="736" y="247" width="28.367661779426488" height="11" fill="#bc4c26"/>
+<text x="770.3676617794265" y="257" font-size="13" font-weight="400">9.83</text>
+<text x="544" y="294" font-size="14" font-weight="400">Заполнение промежутков</text>
+<rect x="736" y="276" width="196.0" height="11" fill="#116b80"/>
+<text x="938.0" y="286" font-size="13" font-weight="400">77.78</text>
+<rect x="736" y="292" width="24.35133189344852" height="11" fill="#bc4c26"/>
+<text x="766.3513318934486" y="302" font-size="13" font-weight="400">9.66</text>
+<text x="544" y="339" font-size="14" font-weight="400">Переполнение</text>
+<rect x="736" y="321" width="30.150509074811865" height="11" fill="#116b80"/>
+<text x="772.1505090748119" y="331" font-size="13" font-weight="400">1.39</text>
+<rect x="736" y="337" width="196.0" height="11" fill="#bc4c26"/>
+<text x="938.0" y="347" font-size="13" font-weight="400">9.04</text>
+<text x="544" y="384" font-size="14" font-weight="400">Граница 256 Б</text>
+<rect x="736" y="366" width="41.88060164366568" height="11" fill="#116b80"/>
+<text x="783.8806016436657" y="376" font-size="13" font-weight="400">1.38</text>
+<rect x="736" y="382" width="196.0" height="11" fill="#bc4c26"/>
+<text x="938.0" y="392" font-size="13" font-weight="400">6.45</text>
+<rect x="20" y="432" width="490" height="324" rx="10" fill="white"/>
+<text x="35" y="462" font-size="18" font-weight="600">Полезная доля занятых блоков, %</text>
+<text x="34" y="498" font-size="14" font-weight="400">Блоки по 128 Б</text>
+<rect x="226" y="480" width="156.8" height="11" fill="#116b80"/>
+<text x="388.8" y="490" font-size="13" font-weight="400">80.00</text>
+<rect x="226" y="496" width="98.0" height="11" fill="#bc4c26"/>
+<text x="330.0" y="506" font-size="13" font-weight="400">50.00</text>
+<text x="34" y="543" font-size="14" font-weight="400">Случайные размеры</text>
+<rect x="226" y="525" width="177.919" height="11" fill="#116b80"/>
+<text x="409.919" y="535" font-size="13" font-weight="400">90.78</text>
+<rect x="226" y="541" width="123.19972" height="11" fill="#bc4c26"/>
+<text x="355.19972" y="551" font-size="13" font-weight="400">62.86</text>
+<text x="34" y="588" font-size="14" font-weight="400">Случайное освобождение</text>
+<rect x="226" y="570" width="177.919" height="11" fill="#116b80"/>
+<text x="409.919" y="580" font-size="13" font-weight="400">90.78</text>
+<rect x="226" y="586" width="123.19972" height="11" fill="#bc4c26"/>
+<text x="355.19972" y="596" font-size="13" font-weight="400">62.86</text>
+<text x="34" y="633" font-size="14" font-weight="400">Заполнение промежутков</text>
+<rect x="226" y="615" width="173.22675999999998" height="11" fill="#116b80"/>
+<text x="405.22676" y="625" font-size="13" font-weight="400">88.38</text>
+<rect x="226" y="631" width="123.92688" height="11" fill="#bc4c26"/>
+<text x="355.92688" y="641" font-size="13" font-weight="400">63.23</text>
+<text x="34" y="678" font-size="14" font-weight="400">Переполнение</text>
+<rect x="226" y="660" width="191.04316" height="11" fill="#116b80"/>
+<text x="423.04316" y="670" font-size="13" font-weight="400">97.47</text>
+<rect x="226" y="676" width="130.01463999999999" height="11" fill="#bc4c26"/>
+<text x="362.01464" y="686" font-size="13" font-weight="400">66.33</text>
+<text x="34" y="723" font-size="14" font-weight="400">Граница 256 Б</text>
+<rect x="226" y="705" width="168.00336" height="11" fill="#116b80"/>
+<text x="400.00336" y="715" font-size="13" font-weight="400">85.72</text>
+<rect x="226" y="721" width="128.65636" height="11" fill="#bc4c26"/>
+<text x="360.65636" y="731" font-size="13" font-weight="400">65.64</text>
+<rect x="530" y="432" width="490" height="324" rx="10" fill="white"/>
+<text x="545" y="462" font-size="18" font-weight="600">Доля отказов, %</text>
+<text x="544" y="498" font-size="14" font-weight="400">Блоки по 128 Б</text>
+<rect x="736" y="480" width="0.0" height="11" fill="#116b80"/>
+<text x="742.0" y="490" font-size="13" font-weight="400">0.00</text>
+<rect x="736" y="496" width="0.0" height="11" fill="#bc4c26"/>
+<text x="742.0" y="506" font-size="13" font-weight="400">0.00</text>
+<text x="544" y="543" font-size="14" font-weight="400">Случайные размеры</text>
+<rect x="736" y="525" width="0.0" height="11" fill="#116b80"/>
+<text x="742.0" y="535" font-size="13" font-weight="400">0.00</text>
+<rect x="736" y="541" width="0.0" height="11" fill="#bc4c26"/>
+<text x="742.0" y="551" font-size="13" font-weight="400">0.00</text>
+<text x="544" y="588" font-size="14" font-weight="400">Случайное освобождение</text>
+<rect x="736" y="570" width="0.0" height="11" fill="#116b80"/>
+<text x="742.0" y="580" font-size="13" font-weight="400">0.00</text>
+<rect x="736" y="586" width="0.0" height="11" fill="#bc4c26"/>
+<text x="742.0" y="596" font-size="13" font-weight="400">0.00</text>
+<text x="544" y="633" font-size="14" font-weight="400">Заполнение промежутков</text>
+<rect x="736" y="615" width="0.0" height="11" fill="#116b80"/>
+<text x="742.0" y="625" font-size="13" font-weight="400">0.00</text>
+<rect x="736" y="631" width="0.0" height="11" fill="#bc4c26"/>
+<text x="742.0" y="641" font-size="13" font-weight="400">0.00</text>
+<text x="544" y="678" font-size="14" font-weight="400">Переполнение</text>
+<rect x="736" y="660" width="67.94928" height="11" fill="#116b80"/>
+<text x="809.94928" y="670" font-size="13" font-weight="400">34.67</text>
+<rect x="736" y="676" width="108.33508" height="11" fill="#bc4c26"/>
+<text x="850.3350800000001" y="686" font-size="13" font-weight="400">55.27</text>
+<text x="544" y="723" font-size="14" font-weight="400">Граница 256 Б</text>
+<rect x="736" y="705" width="0.0" height="11" fill="#116b80"/>
+<text x="742.0" y="715" font-size="13" font-weight="400">0.00</text>
+<rect x="736" y="721" width="0.0" height="11" fill="#bc4c26"/>
+<text x="742.0" y="731" font-size="13" font-weight="400">0.00</text>
+<text x="30" y="789" font-size="15" font-weight="400">Время показано в масштабе каждой пары. Длины полос сравнимы только внутри одной строки.</text>
+<text x="30" y="812" font-size="14" font-weight="400">При переполнении время выделения включает отказы. В сценарии с промежутками измеряется повторное заполнение.</text>
+</g></svg>

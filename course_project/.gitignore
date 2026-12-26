@@ -1,0 +1,9 @@
+/benchmark
+/test_allocator
+/test_san
+*.dSYM/
+/demo
+/OS-15-local.zip
+/build*/
+/cmake-build-*/
+/.DS_Store

@@ -1,0 +1,11 @@
+Linux aarch64
+cc (Debian 14.2.0-19) 14.2.0
+cc -Iinclude -D_DEFAULT_SOURCE -D_DARWIN_C_SOURCE -std=c11 -O2 -Wall -Wextra -Wpedantic src/allocator.c src/first_fit.c src/buddy.c tests/test.c -o test_allocator
+./test_allocator
+First Fit: OK
+Buddy: OK
+cc -Iinclude -D_DEFAULT_SOURCE -D_DARWIN_C_SOURCE -std=c11 -O2 -Wall -Wextra -Wpedantic -O1 -g -fsanitize=address,undefined -fno-sanitize-recover=all src/allocator.c src/first_fit.c src/buddy.c tests/test.c -o test_san
+./test_san
+First Fit: OK
+Buddy: OK
+cc -Iinclude -D_DEFAULT_SOURCE -D_DARWIN_C_SOURCE -std=c11 -O2 -Wall -Wextra -Wpedantic src/allocator.c src/first_fit.c src/buddy.c src/benchmark.c -o benchmark

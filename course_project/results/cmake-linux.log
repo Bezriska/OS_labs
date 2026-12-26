@@ -1,0 +1,68 @@
+cmake version 3.31.6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+cc (Debian 14.2.0-19) 14.2.0
+First Fit
+event             payload occupied     free  largest   blocks
+start                   0        0     1024     1024        1
+A=128, B=128          256      320      704      704        1
+free A                128      160      864      704        2
+C=64                  192      256      768      704        2
+free B, C               0        0     1024     1024        1
+Buddy System
+event             payload occupied     free  largest   blocks
+start                   0        0     1024     1024        1
+A=128, B=128          256      512      512      512        1
+free A                128      256      768      512        2
+C=64                  192      384      640      512        2
+free B, C               0        0     1024     1024        1
+Internal ctest changing into directory: /work/build
+Test project /work/build
+    Start 1: allocator_checks
+1/2 Test #1: allocator_checks .................   Passed    0.04 sec
+    Start 2: demo_checks
+2/2 Test #2: demo_checks ......................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.04 sec
+[ 66%] Built target allocator
+[100%] Built target benchmark
+results/raw.summary.csv
+results/raw.svg
+results/raw.csv
+[100%] Built target experiment
+Non-timing metrics match
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /work/build-san
+[ 10%] Building C object CMakeFiles/allocator.dir/src/allocator.c.o
+[ 30%] Building C object CMakeFiles/allocator.dir/src/first_fit.c.o
+[ 30%] Building C object CMakeFiles/allocator.dir/src/buddy.c.o
+[ 40%] Linking C static library liballocator.a
+[ 40%] Built target allocator
+[ 50%] Building C object CMakeFiles/benchmark.dir/src/benchmark.c.o
+[ 60%] Building C object CMakeFiles/demo.dir/tests/demo.c.o
+[ 70%] Building C object CMakeFiles/test_allocator.dir/tests/test.c.o
+[ 80%] Linking C executable demo
+[ 80%] Built target demo
+[ 90%] Linking C executable benchmark
+[100%] Linking C executable test_allocator
+[100%] Built target benchmark
+[100%] Built target test_allocator
+Internal ctest changing into directory: /work/build-san
+Test project /work/build-san
+    Start 1: allocator_checks
+1/2 Test #1: allocator_checks .................   Passed    0.09 sec
+    Start 2: demo_checks
+2/2 Test #2: demo_checks ......................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.09 sec
